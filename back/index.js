@@ -49,6 +49,8 @@ let notLogUsers = [];
 let notLogGuilds = [];
 
 client.on('ready', async (c) => {
+//client.on('clientReady', async (c) => {
+	 
 	const text = `Pronto! BOT ${pack.name} ver:${pack.version}  ${process.env.NODE_ENV}  Logado como: ${c.user.tag} prefixo: ${config.prefix}`;
 	console.log(text);
 	telegram.send(text);

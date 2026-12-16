@@ -33,7 +33,8 @@ class UsersController {
 			id: req.id,
 			bot: req.bot,
 			system: req.system,
-			flags: req.flags,
+			// discord.js devolve UserFlagsBitField; o schema guarda String
+			flags: req.flags?.bitfield?.toString() ?? null,
 			username: req.username,
 			discriminator: req.discriminator,
 			avatar: req.avatarURL(),
